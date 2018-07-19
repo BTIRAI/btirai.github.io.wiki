@@ -1,7 +1,7 @@
 # Tutorial for Youbot Example
 Here you will find the instructions to run the Youboy example of [Chapter 2](). You will be able to design the AI of the robot designing your own Behavior Tree (BT) via a Graphical User Interface (GUI).
 
-![scenario_pacman](https://user-images.githubusercontent.com/8132627/38174301-537686d8-35cb-11e8-8e6d-4b82c8901376.png)
+![scenario_youbot]https://user-images.githubusercontent.com/8132627/42953697-49d08736-8b7b-11e8-81e4-6bdb39328743.png)
 
 Below you can find the instructions according to your operating system.
 
