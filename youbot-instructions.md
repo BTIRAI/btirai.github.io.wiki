@@ -99,14 +99,14 @@ The nodes have the following meanings:
 
 |Name| Type|Description|
 |---|---|---|
-|IsRobotCloseTo (Object)|Condition| Returns Success if the robot is close to the object defined
-|IsObjectGrasped (Object) |Condition| XXX
-|IsObjectAt (Object)|Condition| XXX
-|IsPathToObjectCollisionFree (Object)|Condition| XXX
-|MoveCloseTo (Object)|Action| XXX
-|GraspObject (Object)|Action| XXX
-|DropObject|Action| XXX
-|UngraspObject|Action| XXX
+|IsRobotCloseTo (Object)|Condition| Returns Success if the robot is close to the object defined in the text field is close to the robot (closer than 0.2 m).
+|IsObjectGrasped (Object) |Condition| Returns Success if the objecy defined in the text field is grasped.
+|IsObjectAt (Object, XXX)|Condition| Returns Success if the robot is close to the object defined in the text field.
+|IsPathToObjectCollisionFree (Object)|Condition| Returns Success if the robot is close to the object defined in the text field.
+|MoveCloseTo (Object)|Action| Moves the robot close to the object defined in the text field.
+|GraspObject (Object)|Action| Grasps the object defined in the text field.
+|DropObject|Action| Drops the currently grasped object.
+|UngraspObject|Action| Place on the side the currently grasped object.
 
 
 
