@@ -93,6 +93,11 @@ The nodes have the following meanings:
 |IsObjectGrasped|Condition| XXX
 |IsObjectAt|Condition| XXX
 |IsPathToObjectCollisionFree|Condition| XXX
+|MoveCloseTo|Condition| XXX
+|GraspObject|Condition| XXX
+|DropObject|Condition| XXX
+|UngraspObject|Condition| XXX
+
 
 
 
