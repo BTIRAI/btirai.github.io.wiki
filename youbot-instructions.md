@@ -85,18 +85,28 @@ Run in a terminal the following commands:
 ------------
 
 Right Click in the editor to add a node. 
+
+Some nodes have a text field to fill. In the text field you must define the object.
+Available objects are:
+* GreenCube
+* YellowCube
+* BlueCube
+* GoalLocation
+
+You can add new objects in the scene in VREP, make sure you put in the text field in the BT the name as it appears in the VREP's Scene Hierarchy (on the left)
+
 The nodes have the following meanings:
 
 |Name| Type|Description|
 |---|---|---|
-|IsRobotCloseTo|Condition| XXX
-|IsObjectGrasped|Condition| XXX
-|IsObjectAt|Condition| XXX
-|IsPathToObjectCollisionFree|Condition| XXX
-|MoveCloseTo|Condition| XXX
-|GraspObject|Condition| XXX
-|DropObject|Condition| XXX
-|UngraspObject|Condition| XXX
+|IsRobotCloseTo (Object)|Condition| Returns Success if the robot is close to the object defined
+|IsObjectGrasped (Object) |Condition| XXX
+|IsObjectAt (Object)|Condition| XXX
+|IsPathToObjectCollisionFree (Object)|Condition| XXX
+|MoveCloseTo (Object)|Action| XXX
+|GraspObject (Object)|Action| XXX
+|DropObject|Action| XXX
+|UngraspObject|Action| XXX
 
 
 
