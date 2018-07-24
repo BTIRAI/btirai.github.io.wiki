@@ -12,7 +12,7 @@ Below you can find the instructions according to your operating system.
 Download and install [Cmake for Windows](https://cmake.org/download/) <br/>
 Download and install [QT5 for Windows](https://www.qt.io/download-qt-for-application-development) (the open source version is free)  <br/>
 Download and install [python3 for Windows](http://docs.python-guide.org/en/latest/starting/install3/win/)<br/>
-Download and install [vrep **version 3.2.3**](http://www.coppeliarobotics.com/previousversions.html)
+Download [vrep **version 3.2.3**](http://www.coppeliarobotics.com/previousversions.html)
 
 2) Download the repository:
 
@@ -20,15 +20,13 @@ Download and install [vrep **version 3.2.3**](http://www.coppeliarobotics.com/pr
 
 3) Build the Software:
 
-Run CMake, set the project (ypoubot) root folder and the desired build folder (your choice). Configure and generate project solution for your favorite IDE (e.g. Visual Studio 13). Then open the solution from your IDE and build the project.
+Run CMake, set the project (youbot) root folder and the desired build folder (your choice). Configure and generate project solution for your favorite IDE (e.g. Visual Studio 13). Then open the solution from your IDE and build the project.
 
 
 ## Run in Windows
 ------------
 
 In a terminal, go to the build directory of the project and then run the following commands:
-
-
 
 Alternatively, run the executable behavior_tree_editor.exe from File Explorer
 
@@ -39,7 +37,7 @@ Alternatively, run the executable behavior_tree_editor.exe from File Explorer
 1) Install Dependencies:
 
 `sudo apt-get install build-essential libgl1-mesa-dev python3-tk qtdeclarative5-dev`
- Download and install [vrep **version 3.2.3**](http://www.coppeliarobotics.com/previousversions.html)
+ Download and extract [vrep **version 3.2.3**](http://www.coppeliarobotics.com/previousversions.html)
 
 
 2) Download the repository:
@@ -59,8 +57,16 @@ Run in a terminal the following commands:
 ## Run in Unix
 ------------
 
-Run in a terminal the following commands:
+Open a terminal, go to the vrep directory extracted. Run the following command
 
+`sh vrep.sh`
+
+
+Open another terminal, go to the build folder of youbot.
+
+`cd bt_editor`
+
+`./behavior_tree_editor`
 
 
 
@@ -70,7 +76,7 @@ Run in a terminal the following commands:
 ## Verify your installation
 ------------
 -In the BT editor: File->Load  <br/>
--Browse in the folder pacmanBT (the one you retrieved in step 2)  <br/>
+-Browse in the folder youbot (the one you retrieved in step 2)  <br/>
 -Select the file youbottree.xml  <br/>
 -A BT should appear in the editor, as in the picture below: <br/>
 
@@ -86,12 +92,12 @@ Run in a terminal the following commands:
 
 Right Click in the editor to add a node. 
 
-Some nodes have a text field to fill. In the text field you must define the object.
+Some nodes have a text field to fill. In the text field, you must define the object.
 Available objects are:
-* GreenCube
-* YellowCube
-* BlueCube
-* GoalLocation
+* greenRectangle
+* yellowRectangle
+* blueRectangle
+* goalLocation
 
 You can add new objects in the scene in VREP, make sure you put in the text field in the BT the name as it appears in the VREP's Scene Hierarchy (on the left)
 
@@ -100,13 +106,13 @@ The nodes have the following meanings:
 |Name| Type|Description|
 |---|---|---|
 |IsRobotCloseTo (Object)|Condition| Returns Success if the robot is close to the object defined in the text field is close to the robot (closer than 0.2 m).
-|IsObjectGrasped (Object) |Condition| Returns Success if the objecy defined in the text field is grasped.
-|IsObjectAt (Object, XXX)|Condition| Returns Success if the robot is close to the object defined in the text field.
+|IsObjectGrasped (Object) |Condition| Returns Success if the object defined in the text field is grasped.
+|IsObjectAt (Object, Object_At)|Condition| Returns Success if Object is at Object_At (e.g. IsObjectAt (greenRectangle, goalLocation)).
 |IsPathToObjectCollisionFree (Object)|Condition| Returns Success if the robot is close to the object defined in the text field.
 |MoveCloseTo (Object)|Action| Moves the robot close to the object defined in the text field.
 |GraspObject (Object)|Action| Grasps the object defined in the text field.
-|DropObject|Action| Drops the currently grasped object.
-|UngraspObject|Action| Place on the side the currently grasped object.
+|PutInFront(Object)|Action| Drops the currently grasped object.
+|PutAside(Object)|Action| Place on the side the currently grasped object.
 
 
 
