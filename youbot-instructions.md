@@ -92,12 +92,17 @@ Open another terminal, go to the build folder of youbot.
 
 Right Click in the editor to add a node. 
 
-Some nodes have a text field to fill. In the text field, you must define the object.
-Available objects are:
+Some nodes have a text field to fill for "Object" and other for "Location". 
+Example of available objects are:
 * greenRectangle
 * yellowRectangle
 * blueRectangle
+
+Example of available locations are:
 * goalLocation
+* location1
+* location2
+* location3
 
 You can add new objects in the scene in VREP, make sure you put in the text field in the BT the name as it appears in the VREP's Scene Hierarchy (on the left)
 
@@ -107,15 +112,12 @@ The nodes have the following meanings:
 |---|---|---|
 |IsRobotCloseTo (Object)|Condition| Returns Success if the robot is close to the object defined in the text field is close to the robot (closer than 0.2 m).
 |IsObjectGrasped (Object) |Condition| Returns Success if the object defined in the text field is grasped.
-|IsObjectAt (Object, Object_At)|Condition| Returns Success if Object is at Object_At (e.g. IsObjectAt (greenRectangle, goalLocation)).
+|IsObjectAt (Object, Location)|Condition| Returns Success if the object is at location (e.g. IsObjectAt (greenRectangle, goalLocation)).
 |IsPathToObjectCollisionFree (Object)|Condition| Returns Success if the robot is close to the object defined in the text field.
 |MoveCloseTo (Object)|Action| Moves the robot close to the object defined in the text field.
 |GraspObject (Object)|Action| Grasps the object defined in the text field.
 |PutInFront(Object)|Action| Drops the currently grasped object.
 |PutAside(Object)|Action| Place on the side the currently grasped object.
-
-
-
 
 {: .tablelines}
 
