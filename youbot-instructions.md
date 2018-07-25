@@ -12,7 +12,7 @@ Below you can find the instructions according to your operating system.
 - Download and install [Cmake for Windows](https://cmake.org/download/) <br/>
 - Download and install [QT5 for Windows](https://www.qt.io/download-qt-for-application-development) (the open source version is free)  <br/>
 - Download and install [python3 for Windows](http://docs.python-guide.org/en/latest/starting/install3/win/)<br/>
-- Download [vrep **version 3.2.3**](http://www.coppeliarobotics.com/previousversions.html)
+- Download [vrep **preferably version 3.2.3**](http://www.coppeliarobotics.com/previousversions.html)
 
 2) Download the repository:
 
@@ -76,13 +76,13 @@ Run in a terminal the following commands:
 
 - In the BT editor: File->Load  <br/>
 -  Browse in the folder youbot (the one you retrieved in step 2)  <br/>
--Select the file youbot_simple_exampleBT.xml  <br/>
+-vSelect the file youbot_simple_exampleBT.xml  <br/>
 - A BT should appear in the editor, as in the picture below: <br/>
 
 ![editorbtexample](https://user-images.githubusercontent.com/8132627/43214063-7f01a3a6-9038-11e8-9dd1-a01efe98f74e.png)
 
--Press the Play <img src="https://user-images.githubusercontent.com/8132627/38174387-df1de3a6-35cc-11e8-9a4f-c3ff40bffe83.png" width="15" height="15"> icon. <br/>
--Enjoy
+- Press the Play <img src="https://user-images.githubusercontent.com/8132627/38174387-df1de3a6-35cc-11e8-9a4f-c3ff40bffe83.png" width="15" height="15"> icon. <br/>
+- Enjoy
 
 
 ## Create your own Behavior Tree
@@ -117,8 +117,6 @@ Example of available locations are:
 
 You can add new objects in the scene in VREP, make sure you put in the text field in the BT the name as it appears in the VREP's Scene Hierarchy (on the left)
 
-
-Press Play to run the BT
-Enjoy
-
+- Press the Play <img src="https://user-images.githubusercontent.com/8132627/38174387-df1de3a6-35cc-11e8-9a4f-c3ff40bffe83.png" width="15" height="15"> icon. <br/>
+- Enjoy
 NOTE: A BT must have the root node. It cannot have loose nodes (non-connected nodes).
