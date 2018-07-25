@@ -9,10 +9,10 @@ Below you can find the instructions according to your operating system.
 ------------
 1) Install Dependencies:
 
-Download and install [Cmake for Windows](https://cmake.org/download/) <br/>
-Download and install [QT5 for Windows](https://www.qt.io/download-qt-for-application-development) (the open source version is free)  <br/>
-Download and install [python3 for Windows](http://docs.python-guide.org/en/latest/starting/install3/win/)<br/>
-Download [vrep **version 3.2.3**](http://www.coppeliarobotics.com/previousversions.html)
+- Download and install [Cmake for Windows](https://cmake.org/download/) <br/>
+- Download and install [QT5 for Windows](https://www.qt.io/download-qt-for-application-development) (the open source version is free)  <br/>
+- Download and install [python3 for Windows](http://docs.python-guide.org/en/latest/starting/install3/win/)<br/>
+- Download [vrep **version 3.2.3**](http://www.coppeliarobotics.com/previousversions.html)
 
 2) Download the repository:
 
@@ -55,12 +55,12 @@ Run in a terminal the following commands:
 ## Run in Unix
 ------------
 
-Open a terminal, go to the vrep directory extracted. Run the following command
+- Open a terminal, go to the vrep directory extracted. Run the following command
 
 `sh vrep.sh`
 
 
-Open another terminal, go to the build folder of youbot and run the following command.
+- Open another terminal, go to the build folder of youbot and run the following command.
 
 `./youbot_behavior_tree_editor`
 
@@ -68,16 +68,16 @@ Open another terminal, go to the build folder of youbot and run the following co
 
 ## Verify your installation
 ------------
--In V-REP: File->Open Scene <br/>
--Select the file youbot_simple_example.ttt  <br/>
--A scene should appear, as in the picture below:  <br/>
+- In V-REP: File->Open Scene <br/>
+- Select the file youbot_simple_example.ttt  <br/>
+- A scene should appear, as in the picture below:  <br/>
 
 ![vrepyoubot](https://user-images.githubusercontent.com/8132627/43214064-7f252b96-9038-11e8-957e-4d7c80be3f75.png)
 
--In the BT editor: File->Load  <br/>
--Browse in the folder youbot (the one you retrieved in step 2)  <br/>
+- In the BT editor: File->Load  <br/>
+-  Browse in the folder youbot (the one you retrieved in step 2)  <br/>
 -Select the file youbot_simple_exampleBT.xml  <br/>
--A BT should appear in the editor, as in the picture below: <br/>
+- A BT should appear in the editor, as in the picture below: <br/>
 
 ![editorbtexample](https://user-images.githubusercontent.com/8132627/43214063-7f01a3a6-9038-11e8-9dd1-a01efe98f74e.png)
 
