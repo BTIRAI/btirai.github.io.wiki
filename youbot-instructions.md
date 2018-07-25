@@ -90,20 +90,7 @@ Open another terminal, go to the build folder of youbot and run the following co
 
 Right Click in the editor to add a node. 
 
-Some nodes have a text field to fill for "Object" and other for "Location". 
-Example of available objects are:
-* greenCube
-* yellowCube
-* blueCube
-
-Example of available locations are:
-* goalLocation
-* location1
-* location2
-* location3
-
-You can add new objects in the scene in VREP, make sure you put in the text field in the BT the name as it appears in the VREP's Scene Hierarchy (on the left)
-
+Leaf nodes have a text field to fill. You can fill in either an object's name or a location name.
 The nodes have the following meanings:
 
 |Name| Type|Description|
@@ -117,8 +104,18 @@ The nodes have the following meanings:
 |PutInFront(Object)|Action| Drops the currently grasped object.
 |PutAside(Object)|Action| Place on the side the currently grasped object.
 
-{: .tablelines}
+Example of available objects are:
+* greenCube
+* yellowCube
+* blueCube
 
+Example of available locations are:
+* goalLocation
+* location1
+* location2
+* location3
+
+You can add new objects in the scene in VREP, make sure you put in the text field in the BT the name as it appears in the VREP's Scene Hierarchy (on the left)
 
 
 Press Play to run the BT
