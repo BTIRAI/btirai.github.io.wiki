@@ -26,10 +26,8 @@ Run CMake, set the project (youbot) root folder and the desired build folder (yo
 ## Run in Windows
 ------------
 
-In a terminal, go to the build directory of the project and then run the following commands:
-
-Alternatively, run the executable behavior_tree_editor.exe from File Explorer
-
+Open the folder where you downloaded V-REP and open vrep.exe
+Open the folder where you builded the code of the repository amd open youbot_behavior_tree_editor.exe.
 
 
 ## Installation in Unix
@@ -62,26 +60,26 @@ Open a terminal, go to the vrep directory extracted. Run the following command
 `sh vrep.sh`
 
 
-Open another terminal, go to the build folder of youbot.
+Open another terminal, go to the build folder of youbot and run the following command.
 
-`cd bt_editor`
-
-`./behavior_tree_editor`
-
-
-
+`./youbot_behavior_tree_editor`
 
 
 
 ## Verify your installation
 ------------
+-In V-REP: File->Open Scene <br/>
+-Select the file youbot_simple_example.ttt  <br/>
+-A scene should appear, as in the picture below:  <br/>
+
+![vrepyoubot](https://user-images.githubusercontent.com/8132627/43214064-7f252b96-9038-11e8-957e-4d7c80be3f75.png)
+
 -In the BT editor: File->Load  <br/>
 -Browse in the folder youbot (the one you retrieved in step 2)  <br/>
--Select the file youbottree.xml  <br/>
+-Select the file youbot_simple_exampleBT.xml  <br/>
 -A BT should appear in the editor, as in the picture below: <br/>
 
-![screenwindows](https://user-images.githubusercontent.com/8132627/38174356-7277665a-35cc-11e8-8fd3-99feb36598e1.jpg)
-
+![editorbtexample](https://user-images.githubusercontent.com/8132627/43214063-7f01a3a6-9038-11e8-9dd1-a01efe98f74e.png)
 
 -Press the Play <img src="https://user-images.githubusercontent.com/8132627/38174387-df1de3a6-35cc-11e8-9a4f-c3ff40bffe83.png" width="15" height="15"> icon. <br/>
 -Enjoy
