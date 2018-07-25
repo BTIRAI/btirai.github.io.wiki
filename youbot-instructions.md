@@ -26,8 +26,8 @@ Run CMake, set the project (youbot) root folder and the desired build folder (yo
 ## Run in Windows
 ------------
 
-Open the folder where you downloaded V-REP and open vrep.exe
-Open the folder where you builded the code of the repository amd open youbot_behavior_tree_editor.exe.
+- Open the folder where you downloaded V-REP and open vrep.exe
+- Open the folder where you builded the code of the repository amd open youbot_behavior_tree_editor.exe.
 
 
 ## Installation in Unix
